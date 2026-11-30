@@ -1,0 +1,11 @@
+query,expected_id,top3_ids,top1_score,hit
+where is my package right now?,1,47 48 1,0.424,1
+how many days until my parcel arrives?,2,2 47 5,0.704,1
+when will the money come back to my bank after I send something back?,7,7 5 6,0.556,1
+my card keeps getting rejected at checkout,11,11 34 33,0.548,1
+I can't remember my login password,18,18 17 20,0.748,1
+can you send products to another country?,21,21 32 48,0.584,1
+"my gadget stopped working, how do I get it fixed under guarantee?",30,30 16 23,0.497,1
+is there a cheaper price for college students?,35,35 39 3,0.594,1
+how do I stop getting promotional emails?,28,28 50 14,0.514,1
+I need a tax invoice for my company,45,44 45 30,0.584,1

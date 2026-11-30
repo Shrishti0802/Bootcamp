@@ -1,0 +1,11 @@
+query,expected_id
+"where is my package right now?",1
+"how many days until my parcel arrives?",2
+"when will the money come back to my bank after I send something back?",7
+"my card keeps getting rejected at checkout",11
+"I can't remember my login password",18
+"can you send products to another country?",21
+"my gadget stopped working, how do I get it fixed under guarantee?",30
+"is there a cheaper price for college students?",35
+"how do I stop getting promotional emails?",28
+"I need a tax invoice for my company",45
