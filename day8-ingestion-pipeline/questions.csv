@@ -1,2 +1,11 @@
 question,source,answer_phrase
-"your question in your own words",YourManual.pdf,exact words from the PDF
+"What is the hottest water this washer should be used with?",manual1.pdf,water hotter than
+"For how many hours can I postpone the end of a wash?",manual1.pdf,finishing time can be delayed
+"How often should the hoses that connect the machine to the tap be changed?",manual1.pdf,replaced every 5 years
+"How can I stop my kids from changing the settings on the control panel?"manual1.pdf,child lock option
+"How much laundry can this model wash in one go?",manual1.pdf,14.0kg
+"Which scholar argued that new policies should start small and then grow step by step?",Manual2.pdf,Charles Lindblom
+"In what year was the bill for seats for women in parliament first brought in?",Manual2.pdf,parliament in 1996
+"What new section did women's groups get added to the early 1980s national plan?",Manual2.pdf,chapter on women and development
+"Which court case created the rules against sexual harassment at work?",Manual2.pdf,Vishakha vs
+"Which part of the Constitution lets the state make special rules to help women?",Manual2.pdf,special provisions in favour of women
