@@ -1,0 +1,5 @@
+pymupdf
+sentence-transformers
+psycopg[binary]
+pgvector
+python-dotenv
