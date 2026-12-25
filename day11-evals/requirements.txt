@@ -1,0 +1,10 @@
+openai
+python-dotenv
+sentence-transformers
+psycopg[binary]
+pgvector
+langfuse
+ragas
+langchain-openai
+langchain-huggingface
+pandas
