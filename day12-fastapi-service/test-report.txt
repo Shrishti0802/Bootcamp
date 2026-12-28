@@ -1,0 +1,16 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\RAMESH\Bootcamp\day12-fastapi-service\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\RAMESH\Bootcamp\day12-fastapi-service
+configfile: pytest.ini
+plugins: anyio-4.16.0, huggingface_hub-2.8.0
+collecting ... collected 6 items
+
+tests/test_api.py::test_health_ok PASSED                                 [ 16%]
+tests/test_api.py::test_ask_requires_api_key PASSED                      [ 33%]
+tests/test_api.py::test_ask_success_returns_answer_and_sources PASSED    [ 50%]
+tests/test_api.py::test_ask_rejects_blank_or_missing_question PASSED     [ 66%]
+tests/test_api.py::test_refusal_is_a_normal_200 PASSED                   [ 83%]
+tests/test_api.py::test_backend_failure_returns_502_without_leaking_details PASSED [100%]
+
+============================== 6 passed in 1.70s ==============================
