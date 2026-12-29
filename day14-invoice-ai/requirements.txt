@@ -6,4 +6,4 @@ openai
 python-dotenv
 rapidocr
 onnxruntime
-pytest
+numpy

@@ -1,0 +1,308 @@
+[
+  {
+    "file": "invoice_01.pdf",
+    "how": "text layer",
+    "confidence": 0.999,
+    "decision": "auto_approved",
+    "reasons": [],
+    "invoice": {
+      "invoice_number": "SLM-2026-001",
+      "invoice_date": "2026-10-05",
+      "vendor_name": "Sri Lakshmi Medical Supplies",
+      "vendor_gstin": "29AABCS4521K1Z8",
+      "buyer_name": "Sunrise Hospital Pvt Ltd",
+      "buyer_gstin": "29AACCS8812R1ZJ",
+      "line_items": [
+        {
+          "description": "Digital thermometer",
+          "hsn_sac": "9025",
+          "quantity": 10.0,
+          "unit_price": 450.0,
+          "amount": 4500.0
+        },
+        {
+          "description": "N95 mask (box of 50)",
+          "hsn_sac": "6307",
+          "quantity": 4.0,
+          "unit_price": 1250.0,
+          "amount": 5000.0
+        }
+      ],
+      "taxable_value": 9500.0,
+      "gst_rate": 18.0,
+      "cgst": 855.0,
+      "sgst": 855.0,
+      "igst": 0.0,
+      "round_off": 0.0,
+      "grand_total": 11210.0,
+      "model_confidence": 0.99
+    }
+  },
+  {
+    "file": "invoice_02.pdf",
+    "how": "text layer",
+    "confidence": 0.999,
+    "decision": "auto_approved",
+    "reasons": [],
+    "invoice": {
+      "invoice_number": "HLE-2026-002",
+      "invoice_date": "2026-10-18",
+      "vendor_name": "Hyderabad Lab Equipments",
+      "vendor_gstin": "36AAHFH9034B1ZL",
+      "buyer_name": "Sunrise Hospital Pvt Ltd",
+      "buyer_gstin": "29AACCS8812R1ZJ",
+      "line_items": [
+        {
+          "description": "Packaging carton (bundle)",
+          "hsn_sac": "4819",
+          "quantity": 3.0,
+          "unit_price": 1100.0,
+          "amount": 3300.0
+        },
+        {
+          "description": "Lab centrifuge tubes (pack)",
+          "hsn_sac": "7010",
+          "quantity": 20.0,
+          "unit_price": 520.0,
+          "amount": 10400.0
+        }
+      ],
+      "taxable_value": 13700.0,
+      "gst_rate": 18.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 2466.0,
+      "round_off": 0.0,
+      "grand_total": 16166.0,
+      "model_confidence": 0.99
+    }
+  },
+  {
+    "file": "invoice_03.pdf",
+    "how": "text layer",
+    "confidence": 0.999,
+    "decision": "auto_approved",
+    "reasons": [],
+    "invoice": {
+      "invoice_number": "WSP-2026-003",
+      "invoice_date": "2026-10-14",
+      "vendor_name": "Western Surgicals Pvt Ltd",
+      "vendor_gstin": "27AAGCW2210P1Z3",
+      "buyer_name": "Metro Diagnostics LLP",
+      "buyer_gstin": "27AAFFM6620N1ZY",
+      "line_items": [
+        {
+          "description": "Sanitizer 5L can",
+          "hsn_sac": "3808",
+          "quantity": 12.0,
+          "unit_price": 760.0,
+          "amount": 9120.0
+        }
+      ],
+      "taxable_value": 9120.0,
+      "gst_rate": 5.0,
+      "cgst": 228.0,
+      "sgst": 228.0,
+      "igst": 0.0,
+      "round_off": 0.0,
+      "grand_total": 9576.0,
+      "model_confidence": 0.99
+    }
+  },
+  {
+    "file": "invoice_04.pdf",
+    "how": "text layer",
+    "confidence": 0.959,
+    "decision": "approval_queue",
+    "reasons": [
+      "vendor_gstin_valid: vendor GSTIN '27AAGCW2210P1ZX' has a bad format or checksum"
+    ],
+    "invoice": {
+      "invoice_number": "WSP-2026-004",
+      "invoice_date": "2026-11-10",
+      "vendor_name": "Western Surgicals Pvt Ltd",
+      "vendor_gstin": "27AAGCW2210P1ZX",
+      "buyer_name": "Metro Diagnostics LLP",
+      "buyer_gstin": "27AAFFM6620N1ZY",
+      "line_items": [
+        {
+          "description": "Pulse oximeter",
+          "hsn_sac": "9018",
+          "quantity": 4.0,
+          "unit_price": 1850.0,
+          "amount": 7400.0
+        }
+      ],
+      "taxable_value": 7400.0,
+      "gst_rate": 18.0,
+      "cgst": 666.0,
+      "sgst": 666.0,
+      "igst": 0.0,
+      "round_off": 0.0,
+      "grand_total": 8732.0,
+      "model_confidence": 0.99
+    }
+  },
+  {
+    "file": "invoice_05.pdf",
+    "how": "text layer",
+    "confidence": 0.964,
+    "decision": "approval_queue",
+    "reasons": [
+      "tax_type_matches_states: inter-state supply must charge IGST, intra-state must charge CGST+SGST (vendor state 29, buyer state 33)"
+    ],
+    "invoice": {
+      "invoice_number": "SLM-2026-005",
+      "invoice_date": "2026-11-12",
+      "vendor_name": "Sri Lakshmi Medical Supplies",
+      "vendor_gstin": "29AABCS4521K1Z8",
+      "buyer_name": "Lakeview Medical Centre",
+      "buyer_gstin": "33AAECL3345Q1Z7",
+      "line_items": [
+        {
+          "description": "BP monitor",
+          "hsn_sac": "9018",
+          "quantity": 3.0,
+          "unit_price": 2400.0,
+          "amount": 7200.0
+        },
+        {
+          "description": "N95 mask (box of 50)",
+          "hsn_sac": "6307",
+          "quantity": 5.0,
+          "unit_price": 1250.0,
+          "amount": 6250.0
+        }
+      ],
+      "taxable_value": 13450.0,
+      "gst_rate": 18.0,
+      "cgst": 1210.5,
+      "sgst": 1210.5,
+      "igst": 0.0,
+      "round_off": 0.0,
+      "grand_total": 15871.0,
+      "model_confidence": 1.0
+    }
+  },
+  {
+    "file": "invoice_06.pdf",
+    "how": "text layer",
+    "confidence": 0.963,
+    "decision": "approval_queue",
+    "reasons": [
+      "cgst_sgst_amount: CGST+SGST is 1935.36 but 18% of 13440.00 is 2419.20"
+    ],
+    "invoice": {
+      "invoice_number": "CBT-2026-006",
+      "invoice_date": "2026-11-15",
+      "vendor_name": "Chennai BioTech Traders",
+      "vendor_gstin": "33AAFCC7788D1ZJ",
+      "buyer_name": "Lakeview Medical Centre",
+      "buyer_gstin": "33AAECL3345Q1Z7",
+      "line_items": [
+        {
+          "description": "Printer toner cartridge",
+          "hsn_sac": "8443",
+          "quantity": 3.0,
+          "unit_price": 3200.0,
+          "amount": 9600.0
+        },
+        {
+          "description": "ECG electrodes (pack)",
+          "hsn_sac": "9018",
+          "quantity": 6.0,
+          "unit_price": 640.0,
+          "amount": 3840.0
+        }
+      ],
+      "taxable_value": 13440.0,
+      "gst_rate": 18.0,
+      "cgst": 967.68,
+      "sgst": 967.68,
+      "igst": 0.0,
+      "round_off": -0.36,
+      "grand_total": 15375.0,
+      "model_confidence": 0.99
+    }
+  },
+  {
+    "file": "invoice_07.pdf",
+    "how": "text layer",
+    "confidence": 0.959,
+    "decision": "approval_queue",
+    "reasons": [
+      "grand_total_matches: grand total is 17815.00 but the parts add up to 16815.00"
+    ],
+    "invoice": {
+      "invoice_number": "DOM-2026-007",
+      "invoice_date": "2026-11-18",
+      "vendor_name": "Delhi Office Mart",
+      "vendor_gstin": "07AAJPD5567L1ZC",
+      "buyer_name": "Sunrise Hospital Pvt Ltd",
+      "buyer_gstin": "29AACCS8812R1ZJ",
+      "line_items": [
+        {
+          "description": "A4 paper ream",
+          "hsn_sac": "4802",
+          "quantity": 30.0,
+          "unit_price": 295.0,
+          "amount": 8850.0
+        },
+        {
+          "description": "Hospital bed sheet set",
+          "hsn_sac": "6302",
+          "quantity": 10.0,
+          "unit_price": 540.0,
+          "amount": 5400.0
+        }
+      ],
+      "taxable_value": 14250.0,
+      "gst_rate": 18.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 2565.0,
+      "round_off": 0.0,
+      "grand_total": 17815.0,
+      "model_confidence": 0.95
+    }
+  },
+  {
+    "file": "invoice_08.png",
+    "how": "ocr",
+    "confidence": 0.993,
+    "decision": "auto_approved",
+    "reasons": [],
+    "invoice": {
+      "invoice_number": "GPC-2026-008",
+      "invoice_date": "2026-11-24",
+      "vendor_name": "Gujarat Packaging Co",
+      "vendor_gstin": "24AAKFG1189M1Z1",
+      "buyer_name": "Lakeview Medical Centre",
+      "buyer_gstin": "33AAECL3345Q1Z7",
+      "line_items": [
+        {
+          "description": "Packaging carton (bundle)",
+          "hsn_sac": "4819",
+          "quantity": 5.0,
+          "unit_price": 1100.0,
+          "amount": 5500.0
+        },
+        {
+          "description": "Lab centrifuge tubes (pack)",
+          "hsn_sac": "7010",
+          "quantity": 10.0,
+          "unit_price": 520.0,
+          "amount": 5200.0
+        }
+      ],
+      "taxable_value": 10700.0,
+      "gst_rate": 18.0,
+      "cgst": 0.0,
+      "sgst": 0.0,
+      "igst": 1926.0,
+      "round_off": 0.0,
+      "grand_total": 12626.0,
+      "model_confidence": 0.95
+    }
+  }
+]

@@ -1,0 +1,105 @@
+file,field,expected,got,correct
+invoice_01.pdf,invoice_number,SLM-2026-001,SLM-2026-001,1
+invoice_01.pdf,invoice_date,2026-10-05,2026-10-05,1
+invoice_01.pdf,vendor_name,Sri Lakshmi Medical Supplies,Sri Lakshmi Medical Supplies,1
+invoice_01.pdf,vendor_gstin,29AABCS4521K1Z8,29AABCS4521K1Z8,1
+invoice_01.pdf,buyer_name,Sunrise Hospital Pvt Ltd,Sunrise Hospital Pvt Ltd,1
+invoice_01.pdf,buyer_gstin,29AACCS8812R1ZJ,29AACCS8812R1ZJ,1
+invoice_01.pdf,taxable_value,9500.0,9500.0,1
+invoice_01.pdf,gst_rate,18.0,18.0,1
+invoice_01.pdf,cgst,855.0,855.0,1
+invoice_01.pdf,sgst,855.0,855.0,1
+invoice_01.pdf,igst,0.0,0.0,1
+invoice_01.pdf,grand_total,11210.0,11210.0,1
+invoice_01.pdf,line_item_count,2,2,1
+invoice_02.pdf,invoice_number,HLE-2026-002,HLE-2026-002,1
+invoice_02.pdf,invoice_date,2026-10-18,2026-10-18,1
+invoice_02.pdf,vendor_name,Hyderabad Lab Equipments,Hyderabad Lab Equipments,1
+invoice_02.pdf,vendor_gstin,36AAHFH9034B1ZL,36AAHFH9034B1ZL,1
+invoice_02.pdf,buyer_name,Sunrise Hospital Pvt Ltd,Sunrise Hospital Pvt Ltd,1
+invoice_02.pdf,buyer_gstin,29AACCS8812R1ZJ,29AACCS8812R1ZJ,1
+invoice_02.pdf,taxable_value,13700.0,13700.0,1
+invoice_02.pdf,gst_rate,18.0,18.0,1
+invoice_02.pdf,cgst,0.0,0.0,1
+invoice_02.pdf,sgst,0.0,0.0,1
+invoice_02.pdf,igst,2466.0,2466.0,1
+invoice_02.pdf,grand_total,16166.0,16166.0,1
+invoice_02.pdf,line_item_count,2,2,1
+invoice_03.pdf,invoice_number,WSP-2026-003,WSP-2026-003,1
+invoice_03.pdf,invoice_date,2026-10-14,2026-10-14,1
+invoice_03.pdf,vendor_name,Western Surgicals Pvt Ltd,Western Surgicals Pvt Ltd,1
+invoice_03.pdf,vendor_gstin,27AAGCW2210P1Z3,27AAGCW2210P1Z3,1
+invoice_03.pdf,buyer_name,Metro Diagnostics LLP,Metro Diagnostics LLP,1
+invoice_03.pdf,buyer_gstin,27AAFFM6620N1ZY,27AAFFM6620N1ZY,1
+invoice_03.pdf,taxable_value,9120.0,9120.0,1
+invoice_03.pdf,gst_rate,5.0,5.0,1
+invoice_03.pdf,cgst,228.0,228.0,1
+invoice_03.pdf,sgst,228.0,228.0,1
+invoice_03.pdf,igst,0.0,0.0,1
+invoice_03.pdf,grand_total,9576.0,9576.0,1
+invoice_03.pdf,line_item_count,1,1,1
+invoice_04.pdf,invoice_number,WSP-2026-004,WSP-2026-004,1
+invoice_04.pdf,invoice_date,2026-11-10,2026-11-10,1
+invoice_04.pdf,vendor_name,Western Surgicals Pvt Ltd,Western Surgicals Pvt Ltd,1
+invoice_04.pdf,vendor_gstin,27AAGCW2210P1ZX,27AAGCW2210P1ZX,1
+invoice_04.pdf,buyer_name,Metro Diagnostics LLP,Metro Diagnostics LLP,1
+invoice_04.pdf,buyer_gstin,27AAFFM6620N1ZY,27AAFFM6620N1ZY,1
+invoice_04.pdf,taxable_value,7400.0,7400.0,1
+invoice_04.pdf,gst_rate,18.0,18.0,1
+invoice_04.pdf,cgst,666.0,666.0,1
+invoice_04.pdf,sgst,666.0,666.0,1
+invoice_04.pdf,igst,0.0,0.0,1
+invoice_04.pdf,grand_total,8732.0,8732.0,1
+invoice_04.pdf,line_item_count,1,1,1
+invoice_05.pdf,invoice_number,SLM-2026-005,SLM-2026-005,1
+invoice_05.pdf,invoice_date,2026-11-12,2026-11-12,1
+invoice_05.pdf,vendor_name,Sri Lakshmi Medical Supplies,Sri Lakshmi Medical Supplies,1
+invoice_05.pdf,vendor_gstin,29AABCS4521K1Z8,29AABCS4521K1Z8,1
+invoice_05.pdf,buyer_name,Lakeview Medical Centre,Lakeview Medical Centre,1
+invoice_05.pdf,buyer_gstin,33AAECL3345Q1Z7,33AAECL3345Q1Z7,1
+invoice_05.pdf,taxable_value,13450.0,13450.0,1
+invoice_05.pdf,gst_rate,18.0,18.0,1
+invoice_05.pdf,cgst,1210.5,1210.5,1
+invoice_05.pdf,sgst,1210.5,1210.5,1
+invoice_05.pdf,igst,0.0,0.0,1
+invoice_05.pdf,grand_total,15871.0,15871.0,1
+invoice_05.pdf,line_item_count,2,2,1
+invoice_06.pdf,invoice_number,CBT-2026-006,CBT-2026-006,1
+invoice_06.pdf,invoice_date,2026-11-15,2026-11-15,1
+invoice_06.pdf,vendor_name,Chennai BioTech Traders,Chennai BioTech Traders,1
+invoice_06.pdf,vendor_gstin,33AAFCC7788D1ZJ,33AAFCC7788D1ZJ,1
+invoice_06.pdf,buyer_name,Lakeview Medical Centre,Lakeview Medical Centre,1
+invoice_06.pdf,buyer_gstin,33AAECL3345Q1Z7,33AAECL3345Q1Z7,1
+invoice_06.pdf,taxable_value,13440.0,13440.0,1
+invoice_06.pdf,gst_rate,18.0,18.0,1
+invoice_06.pdf,cgst,967.68,967.68,1
+invoice_06.pdf,sgst,967.68,967.68,1
+invoice_06.pdf,igst,0.0,0.0,1
+invoice_06.pdf,grand_total,15375.0,15375.0,1
+invoice_06.pdf,line_item_count,2,2,1
+invoice_07.pdf,invoice_number,DOM-2026-007,DOM-2026-007,1
+invoice_07.pdf,invoice_date,2026-11-18,2026-11-18,1
+invoice_07.pdf,vendor_name,Delhi Office Mart,Delhi Office Mart,1
+invoice_07.pdf,vendor_gstin,07AAJPD5567L1ZC,07AAJPD5567L1ZC,1
+invoice_07.pdf,buyer_name,Sunrise Hospital Pvt Ltd,Sunrise Hospital Pvt Ltd,1
+invoice_07.pdf,buyer_gstin,29AACCS8812R1ZJ,29AACCS8812R1ZJ,1
+invoice_07.pdf,taxable_value,14250.0,14250.0,1
+invoice_07.pdf,gst_rate,18.0,18.0,1
+invoice_07.pdf,cgst,0.0,0.0,1
+invoice_07.pdf,sgst,0.0,0.0,1
+invoice_07.pdf,igst,2565.0,2565.0,1
+invoice_07.pdf,grand_total,17815.0,17815.0,1
+invoice_07.pdf,line_item_count,2,2,1
+invoice_08.png,invoice_number,GPC-2026-008,GPC-2026-008,1
+invoice_08.png,invoice_date,2026-11-24,2026-11-24,1
+invoice_08.png,vendor_name,Gujarat Packaging Co,Gujarat Packaging Co,1
+invoice_08.png,vendor_gstin,24AAKFG1189M1Z1,24AAKFG1189M1Z1,1
+invoice_08.png,buyer_name,Lakeview Medical Centre,Lakeview Medical Centre,1
+invoice_08.png,buyer_gstin,33AAECL3345Q1Z7,33AAECL3345Q1Z7,1
+invoice_08.png,taxable_value,10700.0,10700.0,1
+invoice_08.png,gst_rate,18.0,18.0,1
+invoice_08.png,cgst,0.0,0.0,1
+invoice_08.png,sgst,0.0,0.0,1
+invoice_08.png,igst,1926.0,1926.0,1
+invoice_08.png,grand_total,12626.0,12626.0,1
+invoice_08.png,line_item_count,2,2,1

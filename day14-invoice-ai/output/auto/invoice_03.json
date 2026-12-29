@@ -1,0 +1,33 @@
+{
+  "file": "invoice_03.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Western Surgicals Pvt Ltd | TAX INVOICE\nMumbai, Maharashtra | Inv #: WSP-2026-003\nGSTIN: 27AAGCW2210P1Z3\nDated: 14 October 2026\nCustomer: | Metro Diagnostics LLP\nMumbai, Maharashtra\nGSTIN: 27AAFFM6620N1ZY\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | Sanitizer 5L can | 3808 | 12 | 760.00 | 9,120.00\nTaxable Amount | 9,120.00\nCGST @ 2.5% | 228.00\nSGST @ 2.5% | 228.00\nRound off | 0.00\nNet Payable | Rs. 9,576.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Mumbai jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "WSP-2026-003",
+    "invoice_date": "2026-10-14",
+    "vendor_name": "Western Surgicals Pvt Ltd",
+    "vendor_gstin": "27AAGCW2210P1Z3",
+    "buyer_name": "Metro Diagnostics LLP",
+    "buyer_gstin": "27AAFFM6620N1ZY",
+    "line_items": [
+      {
+        "description": "Sanitizer 5L can",
+        "hsn_sac": "3808",
+        "quantity": 12.0,
+        "unit_price": 760.0,
+        "amount": 9120.0
+      }
+    ],
+    "taxable_value": 9120.0,
+    "gst_rate": 5.0,
+    "cgst": 228.0,
+    "sgst": 228.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 9576.0,
+    "model_confidence": 0.99
+  },
+  "error": null
+}

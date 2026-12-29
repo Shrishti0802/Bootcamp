@@ -1,0 +1,33 @@
+{
+  "file": "invoice_04.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Western Surgicals Pvt Ltd | TAX INVOICE\nMumbai, Maharashtra | Inv #: WSP-2026-004\nGSTIN: 27AAGCW2210P1ZX\nDated: 10 November 2026\nCustomer: | Metro Diagnostics LLP\nMumbai, Maharashtra\nGSTIN: 27AAFFM6620N1ZY\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | Pulse oximeter | 9018 | 4 | 1,850.00 | 7,400.00\nTaxable Amount | 7,400.00\nCGST @ 9% | 666.00\nSGST @ 9% | 666.00\nRound off | 0.00\nNet Payable | Rs. 8,732.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Mumbai jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "WSP-2026-004",
+    "invoice_date": "2026-11-10",
+    "vendor_name": "Western Surgicals Pvt Ltd",
+    "vendor_gstin": "27AAGCW2210P1ZX",
+    "buyer_name": "Metro Diagnostics LLP",
+    "buyer_gstin": "27AAFFM6620N1ZY",
+    "line_items": [
+      {
+        "description": "Pulse oximeter",
+        "hsn_sac": "9018",
+        "quantity": 4.0,
+        "unit_price": 1850.0,
+        "amount": 7400.0
+      }
+    ],
+    "taxable_value": 7400.0,
+    "gst_rate": 18.0,
+    "cgst": 666.0,
+    "sgst": 666.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 8732.0,
+    "model_confidence": 0.99
+  },
+  "error": null
+}

@@ -1,0 +1,40 @@
+{
+  "file": "invoice_02.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Hyderabad Lab Equipments | TAX INVOICE\nHyderabad, Telangana | Bill No.: HLE-2026-002\nGSTIN: 36AAHFH9034B1ZL\nInvoice Date: 18-Oct-2026\nBuyer: | Sunrise Hospital Pvt Ltd\nBengaluru, Karnataka\nGSTIN: 29AACCS8812R1ZJ\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | Packaging carton (bundle) | 4819 | 3 | 1,100.00 | 3,300.00\n2 | Lab centrifuge tubes (pack) | 7010 | 20 | 520.00 | 10,400.00\nSub Total | 13,700.00\nIGST @ 18% | 2,466.00\nRound off | 0.00\nTotal Amount | Rs. 16,166.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Hyderabad jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "HLE-2026-002",
+    "invoice_date": "2026-10-18",
+    "vendor_name": "Hyderabad Lab Equipments",
+    "vendor_gstin": "36AAHFH9034B1ZL",
+    "buyer_name": "Sunrise Hospital Pvt Ltd",
+    "buyer_gstin": "29AACCS8812R1ZJ",
+    "line_items": [
+      {
+        "description": "Packaging carton (bundle)",
+        "hsn_sac": "4819",
+        "quantity": 3.0,
+        "unit_price": 1100.0,
+        "amount": 3300.0
+      },
+      {
+        "description": "Lab centrifuge tubes (pack)",
+        "hsn_sac": "7010",
+        "quantity": 20.0,
+        "unit_price": 520.0,
+        "amount": 10400.0
+      }
+    ],
+    "taxable_value": 13700.0,
+    "gst_rate": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2466.0,
+    "round_off": 0.0,
+    "grand_total": 16166.0,
+    "model_confidence": 0.99
+  },
+  "error": null
+}
