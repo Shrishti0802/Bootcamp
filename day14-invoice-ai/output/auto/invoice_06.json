@@ -1,0 +1,40 @@
+{
+  "file": "invoice_06.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Chennai BioTech Traders | TAX INVOICE\nChennai, Tamil Nadu | Inv #: CBT-2026-006\nGSTIN: 33AAFCC7788D1ZJ\nDated: 15 November 2026\nCustomer: | Lakeview Medical Centre\nChennai, Tamil Nadu\nGSTIN: 33AAECL3345Q1Z7\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | Printer toner cartridge | 8443 | 3 | 3,200.00 | 9,600.00\n2 | ECG electrodes (pack) | 9018 | 6 | 640.00 | 3,840.00\nTaxable Amount | 13,440.00\nCGST @ 9% | 967.68\nSGST @ 9% | 967.68\nRound off | -0.36\nNet Payable | Rs. 15,375.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Chennai jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "CBT-2026-006",
+    "invoice_date": "2026-11-15",
+    "vendor_name": "Chennai BioTech Traders",
+    "vendor_gstin": "33AAFCC7788D1ZJ",
+    "buyer_name": "Lakeview Medical Centre",
+    "buyer_gstin": "33AAECL3345Q1Z7",
+    "line_items": [
+      {
+        "description": "Printer toner cartridge",
+        "hsn_sac": "8443",
+        "quantity": 3.0,
+        "unit_price": 3200.0,
+        "amount": 9600.0
+      },
+      {
+        "description": "ECG electrodes (pack)",
+        "hsn_sac": "9018",
+        "quantity": 6.0,
+        "unit_price": 640.0,
+        "amount": 3840.0
+      }
+    ],
+    "taxable_value": 13440.0,
+    "gst_rate": 18.0,
+    "cgst": 967.68,
+    "sgst": 967.68,
+    "igst": 0.0,
+    "round_off": -0.36,
+    "grand_total": 15375.0,
+    "model_confidence": 0.99
+  },
+  "error": null
+}

@@ -1,0 +1,40 @@
+{
+  "file": "invoice_05.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Sri Lakshmi Medical Supplies | TAX INVOICE\nBengaluru, Karnataka | Invoice No.: SLM-2026-005\nGSTIN: 29AABCS4521K1Z8\nDate: 12/11/2026\nBill To: | Lakeview Medical Centre\nChennai, Tamil Nadu\nGSTIN: 33AAECL3345Q1Z7\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | BP monitor | 9018 | 3 | 2,400.00 | 7,200.00\n2 | N95 mask (box of 50) | 6307 | 5 | 1,250.00 | 6,250.00\nTaxable Value | 13,450.00\nCGST @ 9% | 1,210.50\nSGST @ 9% | 1,210.50\nRound off | 0.00\nGrand Total | Rs. 15,871.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Bengaluru jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "SLM-2026-005",
+    "invoice_date": "2026-11-12",
+    "vendor_name": "Sri Lakshmi Medical Supplies",
+    "vendor_gstin": "29AABCS4521K1Z8",
+    "buyer_name": "Lakeview Medical Centre",
+    "buyer_gstin": "33AAECL3345Q1Z7",
+    "line_items": [
+      {
+        "description": "BP monitor",
+        "hsn_sac": "9018",
+        "quantity": 3.0,
+        "unit_price": 2400.0,
+        "amount": 7200.0
+      },
+      {
+        "description": "N95 mask (box of 50)",
+        "hsn_sac": "6307",
+        "quantity": 5.0,
+        "unit_price": 1250.0,
+        "amount": 6250.0
+      }
+    ],
+    "taxable_value": 13450.0,
+    "gst_rate": 18.0,
+    "cgst": 1210.5,
+    "sgst": 1210.5,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 15871.0,
+    "model_confidence": 1.0
+  },
+  "error": null
+}

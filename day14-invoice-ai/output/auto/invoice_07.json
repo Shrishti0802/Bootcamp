@@ -1,0 +1,40 @@
+{
+  "file": "invoice_07.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Delhi Office Mart | TAX INVOICE\nNew Delhi, Delhi | Bill No.: DOM-2026-007\nGSTIN: 07AAJPD5567L1ZC\nInvoice Date: 18-Nov-2026\nBuyer: | Sunrise Hospital Pvt Ltd\nBengaluru, Karnataka\nGSTIN: 29AACCS8812R1ZJ\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | A4 paper ream | 4802 | 30 | 295.00 | 8,850.00\n2 | Hospital bed sheet set | 6302 | 10 | 540.00 | 5,400.00\nSub Total | 14,250.00\nIGST @ 18% | 2,565.00\nRound off | 0.00\nTotal Amount | Rs. 17,815.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to New Delhi jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "DOM-2026-007",
+    "invoice_date": "2026-11-18",
+    "vendor_name": "Delhi Office Mart",
+    "vendor_gstin": "07AAJPD5567L1ZC",
+    "buyer_name": "Sunrise Hospital Pvt Ltd",
+    "buyer_gstin": "29AACCS8812R1ZJ",
+    "line_items": [
+      {
+        "description": "A4 paper ream",
+        "hsn_sac": "4802",
+        "quantity": 30.0,
+        "unit_price": 295.0,
+        "amount": 8850.0
+      },
+      {
+        "description": "Hospital bed sheet set",
+        "hsn_sac": "6302",
+        "quantity": 10.0,
+        "unit_price": 540.0,
+        "amount": 5400.0
+      }
+    ],
+    "taxable_value": 14250.0,
+    "gst_rate": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2565.0,
+    "round_off": 0.0,
+    "grand_total": 17815.0,
+    "model_confidence": 0.95
+  },
+  "error": null
+}

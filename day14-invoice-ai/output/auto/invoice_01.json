@@ -1,0 +1,40 @@
+{
+  "file": "invoice_01.pdf",
+  "mode": "auto",
+  "how": "text layer",
+  "text_quality": 1.0,
+  "raw_text": "Sri Lakshmi Medical Supplies | TAX INVOICE\nBengaluru, Karnataka | Invoice No.: SLM-2026-001\nGSTIN: 29AABCS4521K1Z8\nDate: 05/10/2026\nBill To: | Sunrise Hospital Pvt Ltd\nBengaluru, Karnataka\nGSTIN: 29AACCS8812R1ZJ\nSr | Description | HSN/SAC | Qty | Rate | Amount\n1 | Digital thermometer | 9025 | 10 | 450.00 | 4,500.00\n2 | N95 mask (box of 50) | 6307 | 4 | 1,250.00 | 5,000.00\nTaxable Value | 9,500.00\nCGST @ 9% | 855.00\nSGST @ 9% | 855.00\nRound off | 0.00\nGrand Total | Rs. 11,210.00\nPayment terms: 30 days from invoice date. Goods once sold will not be taken back.\nSubject to Bengaluru jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "SLM-2026-001",
+    "invoice_date": "2026-10-05",
+    "vendor_name": "Sri Lakshmi Medical Supplies",
+    "vendor_gstin": "29AABCS4521K1Z8",
+    "buyer_name": "Sunrise Hospital Pvt Ltd",
+    "buyer_gstin": "29AACCS8812R1ZJ",
+    "line_items": [
+      {
+        "description": "Digital thermometer",
+        "hsn_sac": "9025",
+        "quantity": 10.0,
+        "unit_price": 450.0,
+        "amount": 4500.0
+      },
+      {
+        "description": "N95 mask (box of 50)",
+        "hsn_sac": "6307",
+        "quantity": 4.0,
+        "unit_price": 1250.0,
+        "amount": 5000.0
+      }
+    ],
+    "taxable_value": 9500.0,
+    "gst_rate": 18.0,
+    "cgst": 855.0,
+    "sgst": 855.0,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "grand_total": 11210.0,
+    "model_confidence": 0.99
+  },
+  "error": null
+}

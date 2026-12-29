@@ -1,0 +1,40 @@
+{
+  "file": "invoice_08.png",
+  "mode": "auto",
+  "how": "ocr",
+  "text_quality": 0.991,
+  "raw_text": "TAX INVOICE\nGujarat Packaging Co\nInv #: GPC-2026-008\nAhmedabad, Gujarat | Dated: 24 November 2026\nGSTIN:24AAKFG1189M1Z1\nCustomer: Lakeview Medical Centre\nChennai, Tamil Nadu\nGSTIN: 33AAECL3345Q1Z7\naty | Rate | Amount\nHSN/SAC\nSr Description | 5,500.00\n4819 | 5 | 1,100.00\nPackaging carton (bundle)\n10 | 520.00 | 5,200.00\n7010\n2 Lab centrifuge tubes (pack)\nTaxable Amount | 10,700.00\nIGST @ 18% | 1,926.00\nRound off | 0.00\nNet Payable | Rs. 12,626.00\nSubject to Ahmedabad jurisdiction. This is a computer generated invoice.",
+  "invoice": {
+    "invoice_number": "GPC-2026-008",
+    "invoice_date": "2026-11-24",
+    "vendor_name": "Gujarat Packaging Co",
+    "vendor_gstin": "24AAKFG1189M1Z1",
+    "buyer_name": "Lakeview Medical Centre",
+    "buyer_gstin": "33AAECL3345Q1Z7",
+    "line_items": [
+      {
+        "description": "Packaging carton (bundle)",
+        "hsn_sac": "4819",
+        "quantity": 5.0,
+        "unit_price": 1100.0,
+        "amount": 5500.0
+      },
+      {
+        "description": "Lab centrifuge tubes (pack)",
+        "hsn_sac": "7010",
+        "quantity": 10.0,
+        "unit_price": 520.0,
+        "amount": 5200.0
+      }
+    ],
+    "taxable_value": 10700.0,
+    "gst_rate": 18.0,
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1926.0,
+    "round_off": 0.0,
+    "grand_total": 12626.0,
+    "model_confidence": 0.95
+  },
+  "error": null
+}
