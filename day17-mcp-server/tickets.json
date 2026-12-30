@@ -1,0 +1,20 @@
+[
+  {
+    "ticket_id": "TCK-1001",
+    "equipment": "ECG machine",
+    "hospital": "Apollo Hospital",
+    "issue": "Printout is faint, probably needs a new paper roll",
+    "urgency": "low",
+    "status": "open",
+    "created_at": "2026-12-30T13:15:49+00:00"
+  },
+  {
+    "ticket_id": "TCK-1002",
+    "equipment": "ECG machine",
+    "hospital": "Apollo Hospital",
+    "issue": "Faint ECG printout",
+    "urgency": "low",
+    "status": "open",
+    "created_at": "2026-12-30T13:28:32+00:00"
+  }
+]
