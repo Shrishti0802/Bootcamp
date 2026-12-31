@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+backend/.env
+web/.env.local
+web/node_modules/
+web/.next/
+manuals/*.pdf
+backend/feedback.jsonl
+backend/interactions.jsonl
