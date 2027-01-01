@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pymupdf
+rank-bm25
+openai
+python-dotenv
+psycopg[binary]
+langfuse

@@ -1,0 +1,75 @@
+name: manuals-chat
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-app_dev_password}
+      POSTGRES_DB: appdb
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d appdb"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  api:
+    build: ./backend
+    environment:
+      API_KEY: ${API_KEY:-dev-key-change-me}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      MODEL: ${MODEL:-}
+      DATABASE_URL: postgresql://app:${POSTGRES_PASSWORD:-app_dev_password}@db:5432/appdb
+      PUBLIC_URL: http://localhost:8000
+      MIN_SCORE: ${MIN_SCORE:-1.0}
+      MAX_OUTPUT_TOKENS: ${MAX_OUTPUT_TOKENS:-400}
+      DAILY_BUDGET_USD: ${DAILY_BUDGET_USD:-}
+      PRICE_IN_PER_M: ${PRICE_IN_PER_M:-0.15}
+      PRICE_OUT_PER_M: ${PRICE_OUT_PER_M:-0.60}
+      LANGFUSE_PUBLIC_KEY: ${LANGFUSE_PUBLIC_KEY:-}
+      LANGFUSE_SECRET_KEY: ${LANGFUSE_SECRET_KEY:-}
+      LANGFUSE_BASE_URL: ${LANGFUSE_BASE_URL:-https://cloud.langfuse.com}
+      FEEDBACK_FILE: /data/feedback.jsonl
+      INTERACTIONS_FILE: /data/interactions.jsonl
+      USAGE_FILE: /data/usage.jsonl
+    ports:
+      - "8000:8000"
+    volumes:
+      - ${MANUALS_DIR:-./sample_manuals}:/app/manuals:ro
+      - appdata:/data
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 10s
+    restart: unless-stopped
+
+  ui:
+    build: ./web
+    environment:
+      API_URL: http://api:8000
+      API_KEY: ${API_KEY:-dev-key-change-me}
+      HOSTNAME: 0.0.0.0
+    ports:
+      - "3000:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 15s
+    restart: unless-stopped
+
+volumes:
+  dbdata:
+  appdata:
